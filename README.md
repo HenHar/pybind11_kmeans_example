@@ -18,8 +18,3 @@ Included kmeans implementations:
 
 
 ![screenshot](images/benchmark_results.png)
-
-
-Pybind11 Module:
-Compiled for linux.
-cppKMeans.cpython-313-x86_64-linux-gnu.so
